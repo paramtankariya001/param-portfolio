@@ -1,0 +1,107 @@
+[
+  {
+    "id": "codegrin-technologies",
+    "slug": "codegrin-technologies",
+    "title": "CodeGrin Technologies",
+    "category": "Company Website",
+    "description": "A modern software services and solutions website with reusable components and JSON-based content architecture.",
+    "overview": null,
+    "technologies": [
+      "Next.js",
+      "React.js",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "features": [
+      "Reusable components",
+      "JSON-based content"
+    ],
+    "preview": null,
+    "imageAlt": "",
+    "featured": true,
+    "order": 1,
+    "status": null,
+    "github": null,
+    "website": null,
+    "role": null,
+    "responsibilities": []
+  },
+  {
+    "id": "healthcare-portal",
+    "slug": "healthcare-portal",
+    "title": "HealthCare Portal",
+    "category": "Full-Stack Application",
+    "description": "A healthcare management application supporting appointments, medical records, prescriptions and billing.",
+    "overview": null,
+    "technologies": [
+      "ASP.NET Core MVC",
+      "C#",
+      "SQL Server"
+    ],
+    "features": [
+      "Appointments",
+      "Medical records",
+      "Prescriptions",
+      "Billing"
+    ],
+    "preview": null,
+    "imageAlt": "",
+    "featured": true,
+    "order": 2,
+    "status": null,
+    "github": null,
+    "website": null,
+    "role": null,
+    "responsibilities": []
+  },
+  {
+    "id": "society360",
+    "slug": "society360",
+    "title": "Society360",
+    "category": "Web Application",
+    "description": "A residential society management system with community management and communication features.",
+    "overview": null,
+    "technologies": [
+      "ASP.NET"
+    ],
+    "features": [
+      "Community management",
+      "Resident communication"
+    ],
+    "preview": null,
+    "imageAlt": "",
+    "featured": true,
+    "order": 3,
+    "status": null,
+    "github": null,
+    "website": null,
+    "role": null,
+    "responsibilities": []
+  },
+  {
+    "id": "pizzago",
+    "slug": "pizzago",
+    "title": "PizzaGo",
+    "category": "Mobile Application",
+    "description": "A pizza ordering and delivery application with customer, driver and administration modules.",
+    "overview": null,
+    "technologies": [
+      "Flutter",
+      "Dart",
+      "Firebase"
+    ],
+    "features": [
+      "Pizza ordering and delivery",
+      "Customer, driver and administration modules"
+    ],
+    "preview": null,
+    "imageAlt": "",
+    "featured": true,
+    "order": 4,
+    "status": null,
+    "github": null,
+    "website": null,
+    "role": null,
+    "responsibilities": []
+  }
+]

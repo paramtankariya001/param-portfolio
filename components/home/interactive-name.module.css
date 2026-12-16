@@ -1,0 +1,25 @@
+.outline {
+  -webkit-text-stroke: clamp(1px, 0.12vw, 2px) currentColor;
+  -webkit-text-fill-color: transparent;
+}
+
+.fill {
+  opacity: 0;
+  mask-image: radial-gradient(circle clamp(3rem, 8vw, 8rem) at var(--x, 18%) var(--y, 40%), black 40%, transparent);
+  transition: opacity 220ms ease;
+}
+
+.name[data-reveal] .fill,
+.name:focus-visible .fill {
+  opacity: 1;
+}
+
+.name:focus-visible:not([data-reveal]) .fill {
+  mask-position: center;
+  mask-image: linear-gradient(110deg, transparent, black 35%, transparent 75%);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .name { animation: appear 450ms ease-out; }
+  @keyframes appear { from { opacity: 0; } to { opacity: 1; } }
+}

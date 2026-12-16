@@ -1,0 +1,162 @@
+[
+  {
+    "id": "react",
+    "name": "React.js",
+    "category": "Frontend",
+    "logo": "/icons/react.svg",
+    "logoAlt": "React.js logo",
+    "description": "A JavaScript library for composing interactive interfaces from reusable components that update as application data changes."
+  },
+  {
+    "id": "nextjs",
+    "name": "Next.js",
+    "category": "Frontend",
+    "logo": "/icons/nextjs.svg",
+    "logoAlt": "Next.js logo",
+    "description": "A React framework that combines file-based routing, server rendering and build tooling for production web applications."
+  },
+  {
+    "id": "html5",
+    "name": "HTML5",
+    "category": "Frontend",
+    "logo": "/icons/html5.svg",
+    "logoAlt": "HTML5 logo",
+    "description": "The markup language of the web, providing semantic elements for structuring documents, forms, media and accessible interfaces."
+  },
+  {
+    "id": "css3",
+    "name": "CSS3",
+    "category": "Frontend",
+    "logo": "/icons/css3.svg",
+    "logoAlt": "CSS3 logo",
+    "description": "A stylesheet language used to control layout, typography, responsive behavior and the visual presentation of web pages."
+  },
+  {
+    "id": "tailwindcss",
+    "name": "Tailwind CSS",
+    "category": "Frontend",
+    "logo": "/icons/tailwindcss.svg",
+    "logoAlt": "Tailwind CSS logo",
+    "description": "A utility-first CSS framework for composing responsive layouts and consistent interface styles directly in component markup."
+  },
+  {
+    "id": "javascript",
+    "name": "JavaScript",
+    "category": "Programming Languages",
+    "logo": "/icons/javascript.svg",
+    "logoAlt": "JavaScript logo",
+    "description": "A programming language used to handle browser events, update interfaces and run application logic on servers."
+  },
+  {
+    "id": "typescript",
+    "name": "TypeScript",
+    "category": "Programming Languages",
+    "logo": "/icons/typescript.svg",
+    "logoAlt": "TypeScript logo",
+    "description": "A typed extension of JavaScript that checks code before execution and improves navigation and refactoring in editors."
+  },
+  {
+    "id": "csharp",
+    "name": "C#",
+    "category": "Programming Languages",
+    "logo": "/icons/csharp.svg",
+    "logoAlt": "C# logo",
+    "description": "A general-purpose programming language used with .NET to build web services, desktop applications and backend business logic."
+  },
+  {
+    "id": "aspnet-core",
+    "name": "ASP.NET Core",
+    "category": "Backend",
+    "logo": null,
+    "logoAlt": "",
+    "description": "A cross-platform .NET framework for building web applications and HTTP services with routing, middleware and dependency injection."
+  },
+  {
+    "id": "aspnet-mvc",
+    "name": "ASP.NET MVC",
+    "category": "Backend",
+    "logo": null,
+    "logoAlt": "",
+    "description": "A web framework for the .NET Framework that separates request handling, application data and rendered views."
+  },
+  {
+    "id": "web-api",
+    "name": "Web API",
+    "category": "Backend",
+    "logo": null,
+    "logoAlt": "",
+    "description": "An interface exposed over HTTP that lets clients request data or invoke operations using documented endpoints."
+  },
+  {
+    "id": "microsoftsqlserver",
+    "name": "SQL Server",
+    "category": "Database",
+    "logo": "/icons/microsoftsqlserver.svg",
+    "logoAlt": "SQL Server logo",
+    "description": "A relational database management system that uses Transact-SQL to store, query and manage structured application data."
+  },
+  {
+    "id": "firebase",
+    "name": "Firebase",
+    "category": "Database",
+    "logo": "/icons/firebase.svg",
+    "logoAlt": "Firebase logo",
+    "description": "A Google application platform offering managed data services such as Cloud Firestore and Realtime Database for synchronized client applications."
+  },
+  {
+    "id": "flutter",
+    "name": "Flutter",
+    "category": "Mobile Development",
+    "logo": "/icons/flutter.svg",
+    "logoAlt": "Flutter logo",
+    "description": "A cross-platform UI toolkit for building mobile, web and desktop interfaces from a shared Dart codebase."
+  },
+  {
+    "id": "dart",
+    "name": "Dart",
+    "category": "Mobile Development",
+    "logo": "/icons/dart.svg",
+    "logoAlt": "Dart logo",
+    "description": "A programming language used with Flutter to build responsive interfaces and compile applications for native devices and browsers."
+  },
+  {
+    "id": "motion",
+    "name": "Motion",
+    "category": "Animation",
+    "logo": "/icons/motion.svg",
+    "logoAlt": "Motion logo",
+    "description": "An animation library for the web that supports transitions, gestures and layout animations in interactive React interfaces."
+  },
+  {
+    "id": "vscode",
+    "name": "VS Code",
+    "category": "Development Tools",
+    "logo": "/icons/vscode.svg",
+    "logoAlt": "VS Code logo",
+    "description": "An extensible code editor with debugging, source control integration and language tooling for building and maintaining software."
+  },
+  {
+    "id": "visualstudio",
+    "name": "Visual Studio",
+    "category": "Development Tools",
+    "logo": "/icons/visualstudio.svg",
+    "logoAlt": "Visual Studio logo",
+    "description": "An integrated development environment for writing, debugging, profiling and testing applications, including projects built on .NET."
+  },
+  {
+    "id": "git",
+    "name": "Git",
+    "category": "Development Tools",
+    "logo": "/icons/git.svg",
+    "logoAlt": "Git logo",
+    "description": "A distributed version control system for tracking changes, working on branches and combining contributions across a codebase."
+  },
+  {
+    "id": "github",
+    "name": "GitHub",
+    "category": "Development Tools",
+    "logo": "/icons/github.svg",
+    "logoAlt": "GitHub logo",
+    "description": "A platform for hosting Git repositories, reviewing changes through pull requests and collaborating on issues and releases."
+  }
+]

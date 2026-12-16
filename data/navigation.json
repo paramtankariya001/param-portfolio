@@ -1,0 +1,26 @@
+[
+  {
+    "label": "Home",
+    "href": "/"
+  },
+  {
+    "label": "About",
+    "href": "/about",
+    "disabled": true
+  },
+  {
+    "label": "Projects",
+    "href": "/projects",
+    "disabled": true
+  },
+  {
+    "label": "Resume",
+    "href": "/resume",
+    "disabled": true
+  },
+  {
+    "label": "Contact",
+    "href": "/contact",
+    "disabled": true
+  }
+]

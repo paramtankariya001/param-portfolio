@@ -1,0 +1,27 @@
+{
+  "name": "Param Tankariya",
+  "brand": "PARAM.",
+  "designation": "Full-Stack Developer",
+  "location": "Rajkot, Gujarat, India",
+  "github": "https://github.com/paramtankariya001",
+  "description": "Turning ideas into functional, modern and meaningful digital products.",
+  "email": null,
+  "linkedin": null,
+  "resume": null,
+  "about": {
+    "label": "01 / ABOUT ME",
+    "identity": "PROFILE / PERSONAL IDENTITY",
+    "heading": "Meet",
+    "paragraphs": [
+      "I'm a full-stack developer focused on building meaningful digital experiences.",
+      "My approach combines thoughtful design, reliable architecture and maintainable code."
+    ],
+    "portrait": {
+      "src": "/images/param-portrait.webp",
+      "alt": "Portrait of Param Tankariya",
+      "width": 1200,
+      "height": 1600
+    },
+    "cta": { "label": "More About Me", "href": "/about" }
+  }
+}
